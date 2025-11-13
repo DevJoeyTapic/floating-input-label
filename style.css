@@ -1,0 +1,54 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: #1E90FF;
+}
+
+.form {
+    background: #FFF;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.inputGroup{
+    position: relative;
+}
+
+.inputGroup input {
+    width: 250px;
+    padding: 12px;
+    font-size: 16px;
+    color: #555;
+    border: 1px solid #aaa;
+    outline: none;
+    background: none;
+}
+
+.inputGroup label {
+    position: absolute;
+    top: 12px;
+    left:  0;
+    margin-left: 10px;
+    font-size: 16px;
+    color: #94a3b8;
+    pointer-events: none;
+    transition: 0.3s ease;
+    background-color: #fff;
+    padding: 0 4px;
+}
+
+.inputGroup input:focus ~ label ,
+.inputGroup input:valid ~ label {
+    top: -8px;
+    font-size: 14px;
+    color: #007bff;
+}
+
+.inputGroup  input:focus {
+     border-color: #007bff;
+     box-shadow: 0 0 3px rgba(0,123,255,0.3);
+}
